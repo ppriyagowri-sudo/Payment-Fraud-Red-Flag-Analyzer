@@ -47,3 +47,19 @@ Run the dashboard:
 
 ## Disclaimer
 This project uses synthetic data and rule-based risk scoring for educational purposes. Risk flags do not confirm actual fraud.
+
+
+## Dashboard Screenshots
+
+### Risk Distribution
+![Risk Distribution](Risk%20Distribution.png)
+
+### Transactions by Payment Method
+![Transactions by Payment Method](Transaction%20By%20Payment%20Method.png)
+
+### Risk Level Comparison
+![Risk Level Comparison](Risk%20Level%20Comparision.png)
+
+### Daily Transaction Trends
+![Daily Transaction Trends](Daily%20Transaction%20Trends.png)
+
